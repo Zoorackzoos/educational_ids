@@ -1,0 +1,52 @@
+{
+	"application-name": "Educational ML Powered IDS",
+	"global settings": {
+		"resolution": {
+			"width": 1920,
+			"height": 1080
+		},
+		"text color": "white"
+	},
+	"screens": [
+		{
+			"name": "Main Menu",
+			"background color": "#333333",
+			"navigation menu": {
+				"name": "Main Menu Navigation Menu",
+				"leftwards icon": "../assets/house_icon.svg",
+				"text": "Educational ML Powered IDS",
+				"rightwards slider": {
+					"text to the left of slider": "dark mode",
+					"when on": {
+						"background color": "#006600"
+					},
+					"when off": {
+						"background color": "#990000"
+					},
+					"description of UX": "it's a rounded rectangle with a slider circle that is left when it's turned off which means the rounded rectangle is red. but when the slider is on the rounded rectangle is green."
+				}
+			},
+			"Main Menu Left Section":
+			{
+				"buttons": [
+					{
+						"name": "Main Menu ML Observation Deck Button",
+						"where does this go": "ML Observation Deck page",
+						"background color": "black"
+					},
+					{
+						"name": "Main Menu Cyber Security Word Encyclopedia Button",
+						"where does this go": "Cyber Security Word Encyclopedia page",
+						"background color": "black"
+					},
+					{
+						"name": "Main Menu Help and About Button",
+						"where does this go": "Help and About page",
+						"background color": "black"
+					}
+				]
+			},
+            "Main Menu Right Section": "UX element that is a rotating list of gifs and images that come from the asset folder. I'll have a bunch of testing images that are just shapes that rotate though a fade in and fade out effect."
+		}
+	]
+}
