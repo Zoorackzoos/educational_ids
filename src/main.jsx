@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './sub_web_pages/main_menu/App.jsx'
+import MainMenu from './sub_web_pages/1_main_menu/MainMenu.jsx'
 
 /*
     This reminds me of kivy a little bit.
@@ -18,6 +18,6 @@ import App from './sub_web_pages/main_menu/App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <MainMenu />
   </StrictMode>,
 )
