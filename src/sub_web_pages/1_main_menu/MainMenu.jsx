@@ -4,8 +4,41 @@ import '../App.css'
 // Import the home icon
 import homeIcon from '../0_universal_assets/home_icon.svg'
 
+const show_logs = true
+
+let darkModeSwitchToggle = true
+
+function MainMenuDarkModeSwitch()
+{
+    if (show_logs === true)
+    {
+        console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenuDarkModeSwitch")
+    }
+    if (darkModeSwitchToggle === true)
+    {
+        darkModeSwitchToggle = false
+        if (show_logs === true)
+        {
+            console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenuDarkModeSwitch --> darkModeSwitchToggle =",darkModeSwitchToggle)
+        }
+    }
+    else
+    {
+        darkModeSwitchToggle = true
+        if (show_logs === true)
+        {
+            console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenuDarkModeSwitch --> darkModeSwitchToggle =",darkModeSwitchToggle)
+        }
+    }
+}
+
 function MainMenu()
 {
+    if (show_logs === true)
+    {
+        console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenu")
+    }
+
     return (
         <div className="main_menu">
 
@@ -26,7 +59,11 @@ function MainMenu()
 
                     <label className="toggle_switch">
                         <input type="checkbox" defaultChecked />
-                        <span className="toggle_slider"></span>
+                        <span
+                            className="toggle_slider"
+                            onClick={MainMenuDarkModeSwitch}
+                        >
+                        </span>
                     </label>
                 </div>
 
