@@ -21,6 +21,8 @@
     --button-text: white;
     --border-color: 2px solid gray;
     --dark-mode-slider-background: green;
+    --dark-mode-circle-left-margin-percent: 50%;
+    --dark-mode-circle-right-margin-percent: 0%;
 }
 
 /*
@@ -34,6 +36,8 @@
     --button-text: black;
     --border-color: 2px solid gray;
     --dark-mode-slider-background: red;
+    --dark-mode-circle-left-margin-percent: 0%;
+    --dark-mode-circle-right-margin-percent: 50%;
 }
 
 .main_menu {
@@ -102,6 +106,19 @@
     padding: 5px;
 
     background-color: var(--dark-mode-slider-background);
+}
+
+.toggle_switch_circle_pin {
+    height: 30px;
+    width: 30px;
+    border: var(--border-color);
+    background-color: var(--button-background);
+
+    margin-top: -5px;
+    margin-left: var(--dark-mode-circle-left-margin-percent);
+    margin-right: var(--dark-mode-circle-right-margin-percent);
+
+    border-radius: 100%;
 }
 
 /* Main Menu Content */
