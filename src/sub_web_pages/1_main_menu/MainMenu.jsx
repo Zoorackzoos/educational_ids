@@ -19,6 +19,16 @@ function MainMenu()
 
     const [darkMode, setDarkMode] = useState(true);
 
+    /*
+    if you had
+        onClick={setDarkMode(!darkMode)}
+    instead of
+        onClick={() => setDarkMode(!darkMode)}
+    then it would cause a infinite rendering loop.
+    I can only think because that onClick only accepts functions.
+    So that's why you do a empty function
+    and then whatever contains it.
+     */
     return (
         <div
             className="main_menu"
@@ -40,14 +50,14 @@ function MainMenu()
                 <div className="dark_mode">
                     <p>dark mode</p>
 
-                    <label className="toggle_switch">
-                        <input type="checkbox" defaultChecked />
-                        <span
-                            className="toggle_slider"
-                            onClick={setDarkMode(!darkMode)}
-                        >
-                        </span>
-                    </label>
+                    <button
+                        className="toggle_switch"
+                        onClick={() => setDarkMode(!darkMode)}
+                        aria-label="Toggle dark mode"
+                        aria-pressed={darkMode}
+                    >
+                        <span className="toggle_slider"></span>
+                    </button>
                 </div>
 
             </nav>
