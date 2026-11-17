@@ -15,6 +15,7 @@
 */
 * [data-theme="dark"] {
     --page-background: #333333;
+    --navigation-bar-background: black;
     --page-text: white;
     --button-background: black;
     --button-text: white;
@@ -27,10 +28,11 @@
 */
 * [data-theme="light"] {
     --page-background: white;
+    --navigation-bar-background: #eeeeee;
     --page-text: black;
     --button-background: #eeeeee;
     --button-text: black;
-    --border-color: white;
+    --border-color: 2px solid gray;
     --dark-mode-slider-background: red;
 }
 
@@ -50,7 +52,7 @@
     display: flex;
     align-items: center;
 
-    background-color: var(--page-background);
+    background-color: var(--navigation-bar-background);
     border: var(--border-color);
 
     padding: 0 12px;
