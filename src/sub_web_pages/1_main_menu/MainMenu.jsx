@@ -16,7 +16,7 @@ function MainMenu()
         console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenu")
     }
 
-
+    // if you put this in global the program gets upset.
     const [darkMode, setDarkMode] = useState(true);
 
     /*
@@ -49,14 +49,12 @@ function MainMenu()
 
                 <div className="dark_mode">
                     <p>dark mode</p>
-
                     <button
-                        className="toggle_switch"
+                        className="toggle_switch_rectangle_background"
                         onClick={() => setDarkMode(!darkMode)}
                         aria-label="Toggle dark mode"
                         aria-pressed={darkMode}
                     >
-                        <span className="toggle_slider"></span>
                     </button>
                 </div>
 

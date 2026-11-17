@@ -93,47 +93,15 @@
 }
 
 /* Toggle Switch */
-.toggle_switch {
-    position: relative;
-    display: inline-block;
+.toggle_switch_rectangle_background {
+    height: 32.5px;
+    width: 60px;
 
-    width: 72px;
-    height: 30px;
-}
-
-.toggle_switch input {
-    opacity: 0;
-    width: 0;
-    height: 0;
-}
-
-.toggle_slider {
-    position: absolute;
-    cursor: pointer;
-
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-
-    background-color: var(--dark-mode-slider-background);
     border: var(--border-color);
     border-radius: 5px;
-}
+    padding: 5px;
 
-.toggle_slider::before {
-    content: "";
-
-    position: absolute;
-    width: 27px;
-    height: 27px;
-
-    right: 0;
-    bottom: 0;
-
-    background-color: var(--button-background);
-    border: var(--border-color);
-    border-radius: 50%;
+    background-color: var(--dark-mode-slider-background);
 }
 
 /* Main Menu Content */
