@@ -1,21 +1,56 @@
+
 import '../App.css'
+
+// Import the home icon
+import homeIcon from '../0_universal_assets/home_icon.svg'
 
 function MainMenu()
 {
-  const navigation_bar_manu =
-      <nav className='navigation_bar_manu'>
-          <button onClick={() => navigate("/MainMenu")}>
-            <img
-                src="../0_universal_assets/home_icon.svg"
-                alt="home icon. Goes to the main menu."
-            />
-          </button>
-          <h1> Educational ML powered IDS </h1>
-          <p> Dark Mode </p>
+    return (
+        <div className="main_menu">
 
-      </nav>
+            {/* Navigation Bar */}
+            <nav className="navigation_bar">
 
-  return navigation_bar_manu;
+                <a href="/" className="home_button">
+                    <img
+                        src={homeIcon}
+                        alt="Main Menu"
+                    />
+                </a>
+
+                <h1>Educational ML powered IDS</h1>
+
+                <div className="dark_mode">
+                    <p>dark mode</p>
+
+                    <label className="toggle_switch">
+                        <input type="checkbox" defaultChecked />
+                        <span className="toggle_slider"></span>
+                    </label>
+                </div>
+
+            </nav>
+
+            {/* Main Menu Buttons */}
+            <main className="main_menu_content">
+
+                <button className="menu_button">
+                    ML observation deck
+                </button>
+
+                <button className="menu_button">
+                    Cybersecurity word encyclopedia
+                </button>
+
+                <button className="menu_button">
+                    help &amp; about
+                </button>
+
+            </main>
+
+        </div>
+    )
 }
 
 export default MainMenu
