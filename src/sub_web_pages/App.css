@@ -6,12 +6,39 @@
     box-sizing: border-box;
 }
 
-/* Entire application */
+/*
+    Dark mode
+    this is a multi variable declaration in a css file
+    that you can use other places
+
+    it's kinda fucky because it's also a conditional.
+*/
+* [data-theme="dark"] {
+    --page-background: #333333;
+    --page-text: white;
+    --button-background: black;
+    --button-text: white;
+    --border-color: 2px solid gray;
+    --dark-mode-slider-background: green;
+}
+
+/*
+    Light mode
+*/
+* [data-theme="light"] {
+    --page-background: white;
+    --page-text: black;
+    --button-background: #eeeeee;
+    --button-text: black;
+    --border-color: white;
+    --dark-mode-slider-background: red;
+}
+
 .main_menu {
     width: 100%;
     min-height: 100vh;
-    background-color: #333333;
-    color: white;
+    background-color: var(--page-background);
+    color: var(--page-text);
     font-family: Arial, sans-serif;
 }
 
@@ -23,8 +50,8 @@
     display: flex;
     align-items: center;
 
-    background-color: black;
-    border: 2px solid gray;
+    background-color: var(--page-background);
+    border: var(--border-color);
 
     padding: 0 12px;
     gap: 12px;
@@ -57,7 +84,7 @@
 }
 
 .dark_mode p {
-    border: 1px solid gray;
+    border: var(--border-color);
     border-radius: 5px;
     padding: 5px;
     font-size: 16px;
@@ -87,8 +114,8 @@
     right: 0;
     bottom: 0;
 
-    background-color: green;
-    border: 1px solid gray;
+    background-color: var(--dark-mode-slider-background);
+    border: var(--border-color);
     border-radius: 5px;
 }
 
@@ -102,8 +129,8 @@
     right: 0;
     bottom: 0;
 
-    background-color: black;
-    border: 1px solid gray;
+    background-color: var(--button-background);
+    border: var(--border-color);
     border-radius: 50%;
 }
 
@@ -121,10 +148,10 @@
 
 /* Navigation Buttons */
 .menu_button {
-    background-color: black;
-    color: white;
+    background-color: var(--button-background);
+    color: var(--button-text);
 
-    border: 2px solid gray;
+    border: var(--border-color);
 
     padding: 7px 15px;
 

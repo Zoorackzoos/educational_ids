@@ -1,3 +1,6 @@
+console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx")
+
+import {useState} from "react";
 
 import '../App.css'
 
@@ -6,32 +9,6 @@ import homeIcon from '../0_universal_assets/home_icon.svg'
 
 const show_logs = true
 
-let darkModeSwitchToggle = true
-
-function MainMenuDarkModeSwitch()
-{
-    if (show_logs === true)
-    {
-        console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenuDarkModeSwitch")
-    }
-    if (darkModeSwitchToggle === true)
-    {
-        darkModeSwitchToggle = false
-        if (show_logs === true)
-        {
-            console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenuDarkModeSwitch --> darkModeSwitchToggle =",darkModeSwitchToggle)
-        }
-    }
-    else
-    {
-        darkModeSwitchToggle = true
-        if (show_logs === true)
-        {
-            console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenuDarkModeSwitch --> darkModeSwitchToggle =",darkModeSwitchToggle)
-        }
-    }
-}
-
 function MainMenu()
 {
     if (show_logs === true)
@@ -39,8 +16,14 @@ function MainMenu()
         console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenu")
     }
 
+
+    const [darkMode, setDarkMode] = useState(true);
+
     return (
-        <div className="main_menu">
+        <div
+            className="main_menu"
+            data-theme={darkMode ? "dark" : "light"}
+        >
 
             {/* Navigation Bar */}
             <nav className="navigation_bar">
@@ -61,7 +44,7 @@ function MainMenu()
                         <input type="checkbox" defaultChecked />
                         <span
                             className="toggle_slider"
-                            onClick={MainMenuDarkModeSwitch}
+                            onClick={setDarkMode(!darkMode)}
                         >
                         </span>
                     </label>
