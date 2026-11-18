@@ -55,14 +55,14 @@ function MainMenu()
                         aria-label="Toggle dark mode"
                         aria-pressed={darkMode}
                     >
-                        <button
+                        <span
                             className="toggle_switch_circle_pin"
                             onClick={() => setDarkMode(!darkMode)}
                             aria-label="Toggle dark mode"
                             aria-pressed={darkMode}
                         >
 
-                        </button>
+                        </span>
                     </button>
                 </div>
 

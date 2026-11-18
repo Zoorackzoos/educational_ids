@@ -95,31 +95,47 @@
 }
 
 /* Toggle Switch */
+/* Rectangle Background */
 .toggle_switch_rectangle_background {
-    height: 32.5px;
+    position: relative;
+
+    height: 32px;
     width: 60px;
 
-    border: var(--border-color);
+    border: 1px solid white;
     border-radius: 5px;
-    padding: 5px;
+
+    padding: 2px;
 
     cursor: pointer;
 
     background-color: var(--dark-mode-slider-background);
+    transition: background-color 0.3s ease;
 }
 
+/* Circular Pin */
 .toggle_switch_circle_pin {
-    height: 30px;
-    width: 30px;
-    border: var(--border-color);
+    position: absolute;
+
+    height: 26px;
+    width: 26px;
+
+    top: 2px;
+    left: 2px;
+
+    border: 1px solid white;
     background-color: var(--button-background);
 
-    margin-top: -5px;
-    margin-left: var(--dark-mode-circle-left-margin-percent);
+    border-radius: 50%;
 
-    cursor: pointer;
+    transform: translateX(28px);
+    transition: transform 0.3s ease;
+}
 
-    border-radius: 100%;
+/* Light Mode: Move Circle Left */
+.main_menu[data-theme="light"]
+.toggle_switch_circle_pin {
+    transform: translateX(0);
 }
 
 /* Main Menu Content */
