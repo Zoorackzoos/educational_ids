@@ -103,6 +103,8 @@
     border-radius: 5px;
     padding: 5px;
 
+    cursor: pointer;
+
     background-color: var(--dark-mode-slider-background);
 }
 
@@ -114,6 +116,8 @@
 
     margin-top: -5px;
     margin-left: var(--dark-mode-circle-left-margin-percent);
+
+    cursor: pointer;
 
     border-radius: 100%;
 }
