@@ -5,7 +5,7 @@ if (showLogs === true)
     console.log("src/sub_web_pages/1_reuseable_components/NavigationBar.js");
 }
 
-import '../App.css'
+import '../../App.css';
 import homeIcon from "../0_universal_assets/home_icon.svg";
 
 function NavigationBar({ title, darkMode, setDarkMode })

@@ -5,22 +5,18 @@ if (showLogs === true)
     console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx");
 }
 
-import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
-import '../App.css';
-
+import '../../App.css';
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
 import ImageSlideshow from "./ImageSlideshow.jsx";
 
-function MainMenu()
+function MainMenu({ darkMode, setDarkMode })
 {
     if (showLogs === true)
     {
-        console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenu")
+        console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx --> MainMenu");
     }
-
-    // if you put this in global the program gets upset.
-    const [darkMode, setDarkMode] = useState(true);
 
     return (
         <div
@@ -48,9 +44,12 @@ function MainMenu()
                         Cybersecurity word encyclopedia
                     </button>
 
-                    <button className="main_menu__main_content__page_buttons__button">
+                    <Link
+                        to="/help-about"
+                        className="main_menu__main_content__page_buttons__button"
+                    >
                         help &amp; about
-                    </button>
+                    </Link>
 
                 </main>
 

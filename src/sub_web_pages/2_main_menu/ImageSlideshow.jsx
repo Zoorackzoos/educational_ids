@@ -12,7 +12,7 @@ import redTriangle from "../0_universal_assets/shapes/red_triangle.png";
 import greenSquare from "../0_universal_assets/shapes/green_square.png";
 import blueCircle from "../0_universal_assets/shapes/blue_circle.png";
 
-import '../App.css';
+import '../../App.css';
 
 const imageList = [
     redTriangle,
