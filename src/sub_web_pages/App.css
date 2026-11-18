@@ -4,39 +4,40 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    --border-radius: 5px;
 }
 
-/*
-    Dark mode
-    this is a multi variable declaration in a css file
-    that you can use other places
+    /*
+        Dark mode
+        this is a multi variable declaration in a css file
+        that you can use other places
 
-    it's kinda fucky because it's also a conditional.
-*/
-* [data-theme="dark"] {
-    --page-background: #333333;
-    --navigation-bar-background: black;
-    --page-text: white;
-    --button-background: black;
-    --button-text: white;
-    --border-color: 2px solid gray;
-    --dark-mode-slider-background: green;
-    --dark-mode-circle-left-margin-percent: 50%;
-}
+        it's kinda fucky because it's also a conditional.
+    */
+        * [data-theme="dark"] {
+            --page-background: #333333;
+            --navigation-bar-background: black;
+            --page-text: white;
+            --button-background: black;
+            --button-text: white;
+            --border-color: 2px solid gray;
+            --dark-mode-slider-background: green;
+            --dark-mode-circle-left-margin-percent: 50%;
+        }
 
-/*
-    Light mode
-*/
-* [data-theme="light"] {
-    --page-background: white;
-    --navigation-bar-background: #eeeeee;
-    --page-text: black;
-    --button-background: #eeeeee;
-    --button-text: black;
-    --border-color: 2px solid gray;
-    --dark-mode-slider-background: red;
-    --dark-mode-circle-left-margin-percent: -60%;
-}
+        /*
+            Light mode
+        */
+        * [data-theme="light"] {
+            --page-background: white;
+            --navigation-bar-background: #eeeeee;
+            --page-text: black;
+            --button-background: #eeeeee;
+            --button-text: black;
+            --border-color: 2px solid gray;
+            --dark-mode-slider-background: red;
+            --dark-mode-circle-left-margin-percent: -60%;
+        }
 
 .main_menu {
     width: 100%;
@@ -47,120 +48,141 @@
 }
 
 /* Navigation Bar */
-.navigation_bar {
-    width: 100%;
-    height: 60px;
+    .navigation_bar {
+        width: 100%;
+        height: 60px;
 
-    display: flex;
-    align-items: center;
+        display: flex;
+        align-items: center;
 
-    background-color: var(--navigation-bar-background);
-    border: var(--border-color);
+        background-color: var(--navigation-bar-background);
+        border: var(--border-color);
 
-    padding: 0 12px;
-    gap: 12px;
-}
+        padding: 0 12px;
+        gap: 12px;
+    }
+
+    /* Application Title */
+    .navigation_bar h1 {
+        font-size: 26px;
+        font-weight: normal;
+    }
 
 /* Home Icon */
-.home_button {
-    display: flex;
-    align-items: center;
-}
+    .home_button {
+        display: flex;
+        align-items: center;
+    }
 
-.home_button img {
-    width: 36px;
-    height: 36px;
-}
-
-/* Application Title */
-.navigation_bar h1 {
-    font-size: 26px;
-    font-weight: normal;
-}
+    .home_button img {
+        width: 36px;
+        height: 36px;
+    }
 
 /* Dark Mode Section */
-.dark_mode {
-    margin-left: auto;
+    .dark_mode {
+        margin-left: auto;
 
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
 
-.dark_mode p {
-    border: var(--border-color);
-    border-radius: 5px;
-    padding: 5px;
-    font-size: 16px;
-}
+    .dark_mode p {
+        border: var(--border-color);
+        border-radius: var(--border-radius);
+        padding: 5px;
+        font-size: 16px;
+    }
 
 /* Toggle Switch */
-/* Rectangle Background */
-.toggle_switch_rectangle_background {
-    position: relative;
+    /* Rectangle Background */
+    .toggle_switch_rectangle_background {
+        position: relative;
 
-    height: 32px;
-    width: 60px;
+        height: 32px;
+        width: 60px;
 
-    border: 1px solid white;
-    border-radius: 5px;
+        border: 1px solid white;
+        border-radius: var(--border-radius);
 
-    padding: 2px;
+        padding: 2px;
 
-    cursor: pointer;
+        cursor: pointer;
 
-    background-color: var(--dark-mode-slider-background);
-    transition: background-color 0.3s ease;
-}
+        background-color: var(--dark-mode-slider-background);
+        transition: background-color 0.3s ease;
+    }
 
-/* Circular Pin */
-.toggle_switch_circle_pin {
-    position: absolute;
+    /* Circular Pin */
+    .toggle_switch_circle_pin {
+        position: absolute;
 
-    height: 26px;
-    width: 26px;
+        height: 26px;
+        width: 26px;
 
-    top: 2px;
-    left: 2px;
+        top: 2px;
+        left: 2px;
 
-    border: 1px solid white;
-    background-color: var(--button-background);
+        border: 1px solid white;
+        background-color: var(--button-background);
 
-    border-radius: 50%;
+        border-radius: var(--border-radius);
 
-    transform: translateX(28px);
-    transition: transform 0.3s ease;
-}
+        transform: translateX(28px);
+        transition: transform 0.3s ease;
+    }
 
-/* Light Mode: Move Circle Left */
-.main_menu[data-theme="light"]
-.toggle_switch_circle_pin {
-    transform: translateX(0);
-}
+    /* Light Mode: Move Circle Left */
+    .main_menu[data-theme="light"]
+    .toggle_switch_circle_pin {
+        transform: translateX(0);
+    }
 
-/* Main Menu Content */
-.main_menu_content {
-    min-height: calc(100vh - 60px);
+/* main menu */
+    /* Main Menu Content */
+    .main_menu__main_content {
+        display: flex;
+        flex-direction: row;
 
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+        padding-top: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
 
-    padding: 15px 28px;
-    gap: 12px;
-}
+    .main_menu__main_content__page_buttons {
+        min-height: calc(100vh - 60px);
 
-/* Navigation Buttons */
-.menu_button {
-    background-color: var(--button-background);
-    color: var(--button-text);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
 
-    border: var(--border-color);
+        /* Navigation Buttons */
+        .main_menu__main_content__page_buttons__button {
+            background-color: var(--button-background);
+            color: var(--button-text);
 
-    padding: 7px 15px;
+            border: var(--border-color);
 
-    font-size: 25px;
-    font-family: Arial, sans-serif;
+            padding: 7px 15px;
 
-    cursor: pointer;
-}
+            font-size: 25px;
+            font-family: Arial, sans-serif;
+
+            cursor: pointer;
+        }
+
+    /* image slideshow */
+    .main_menu__image_slideshow{
+        border: var(--border-color);
+        border-radius: var(--border-radius);
+
+        margin-left: auto;
+
+        width: 360px;
+        height: 360px;
+
+        background-color: var(--button-background);
+    }

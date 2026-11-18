@@ -2,10 +2,15 @@ console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx")
 
 import {useState} from "react";
 
-import '../App.css'
+import '../App.css';
 
 // Import the home icon
-import homeIcon from '../0_universal_assets/home_icon.svg'
+import homeIcon from '../0_universal_assets/home_icon.svg';
+
+// rotating fade in, fade out image element images
+import redTriangle from "../0_universal_assets/shapes/red_triangle.png";
+import greenSquare from "../0_universal_assets/shapes/green_square.png";
+import blueCircle from "../0_universal_assets/shapes/blue_circle.png";
 
 const show_logs = true
 
@@ -18,6 +23,13 @@ function MainMenu()
 
     // if you put this in global the program gets upset.
     const [darkMode, setDarkMode] = useState(true);
+
+    const mainMainRotatingSelectionOfImagePathsList =
+        [
+            redTriangle,
+            greenSquare,
+            blueCircle,
+        ]
 
     /*
     if you had
@@ -68,22 +80,29 @@ function MainMenu()
 
             </nav>
 
-            {/* Main Menu Buttons */}
-            <main className="main_menu_content">
+            <div className="main_menu__main_content">
+                {/* Main Menu Buttons */}
+                <main className="main_menu__main_content__page_buttons">
 
-                <button className="menu_button">
-                    ML observation deck
-                </button>
+                    <button className="main_menu__main_content__page_buttons__button">
+                        ML observation deck
+                    </button>
 
-                <button className="menu_button">
-                    Cybersecurity word encyclopedia
-                </button>
+                    <button className="main_menu__main_content__page_buttons__button">
+                        Cybersecurity word encyclopedia
+                    </button>
 
-                <button className="menu_button">
-                    help &amp; about
-                </button>
+                    <button className="main_menu__main_content__page_buttons__button">
+                        help &amp; about
+                    </button>
 
-            </main>
+                </main>
+
+                <img
+                    src={mainMainRotatingSelectionOfImagePathsList[0]} alt="First image"
+                    className="main_menu__image_slideshow"
+                />
+            </div>
 
         </div>
     )
