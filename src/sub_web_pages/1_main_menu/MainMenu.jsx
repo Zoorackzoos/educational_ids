@@ -1,6 +1,6 @@
 console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx")
 
-import {useState} from "react";
+import { useState, useEffect } from 'react';
 
 import '../App.css';
 
@@ -24,12 +24,49 @@ function MainMenu()
     // if you put this in global the program gets upset.
     const [darkMode, setDarkMode] = useState(true);
 
+    // image index :-3
+    const [imageIndex, setImageIndex] = useState(0);
+    // the image slideshow fades in and out.
+    const [imageVisible, setImageVisible] = useState(true);
+
     const mainMainRotatingSelectionOfImagePathsList =
         [
             redTriangle,
             greenSquare,
             blueCircle,
         ]
+
+    useEffect(() => {
+
+        // Wait 2.5 seconds before fading out
+        const fadeOutTimer = setTimeout(() => {
+            setImageVisible(false);
+        }, 2500);
+
+        // Wait 3 seconds before changing images
+        const changeImageTimer = setTimeout(() => {
+
+            // Move to the next image
+            setImageIndex((previousIndex) =>
+                (previousIndex + 1) % mainMainRotatingSelectionOfImagePathsList.length
+            );
+
+            // Make the new image visible
+            setImageVisible(true);
+
+        }, 3000);
+
+        // Clean up timers when the image changes
+        return () => {
+            clearTimeout(fadeOutTimer);
+            clearTimeout(changeImageTimer);
+        };
+
+    }, [imageIndex]);
+
+    setTimeout(() => {
+        setImageVisible(false);
+    }, 2500);
 
     /*
     if you had
@@ -98,10 +135,15 @@ function MainMenu()
 
                 </main>
 
-                <img
-                    src={mainMainRotatingSelectionOfImagePathsList[0]} alt="First image"
-                    className="main_menu__image_slideshow"
-                />
+                <div className="main_menu__image_slideshow">
+                    <img
+                        src={mainMainRotatingSelectionOfImagePathsList[imageIndex]}
+                        alt={`Slideshow image ${imageIndex + 1}`}
+                        className={`main_menu__image_slideshow__image ${
+                            imageVisible ? "" : "hidden"
+                        }`}
+                    />
+                </div>
             </div>
 
         </div>
