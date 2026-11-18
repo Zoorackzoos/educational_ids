@@ -1,6 +1,6 @@
-const show_logs = true;
+import showLogs from "./sub_web_pages/1_reuseable_components/ShowLogs.jsx";
 
-if (show_logs)
+if (showLogs)
 {
     console.log("src/main.jsx");
 }
@@ -8,7 +8,7 @@ if (show_logs)
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import MainMenu from './sub_web_pages/1_main_menu/MainMenu.jsx'
+import MainMenu from './sub_web_pages/2_main_menu/MainMenu.jsx'
 
 /*
     This reminds me of kivy a little bit.
