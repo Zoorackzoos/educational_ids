@@ -1,4 +1,9 @@
-console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx")
+const show_logs = true;
+
+if (show_logs)
+{
+    console.log("src/sub_web_pages/1_main_menu/MainMenu.jsx");
+}
 
 import { useState, useEffect } from 'react';
 
@@ -11,8 +16,6 @@ import homeIcon from '../0_universal_assets/home_icon.svg';
 import redTriangle from "../0_universal_assets/shapes/red_triangle.png";
 import greenSquare from "../0_universal_assets/shapes/green_square.png";
 import blueCircle from "../0_universal_assets/shapes/blue_circle.png";
-
-const show_logs = true
 
 function MainMenu()
 {

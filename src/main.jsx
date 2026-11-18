@@ -1,4 +1,9 @@
-console.log("src/main.jsx")
+const show_logs = true;
+
+if (show_logs)
+{
+    console.log("src/main.jsx");
+}
 
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
