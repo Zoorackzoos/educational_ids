@@ -5,6 +5,8 @@ if (showLogs === true)
     console.log("src/sub_web_pages/1_reuseable_components/NavigationBar.js");
 }
 
+import { Link } from 'react-router-dom';
+
 import '../../App.css';
 import homeIcon from "../0_universal_assets/home_icon.svg";
 
@@ -13,11 +15,18 @@ function NavigationBar({ title, darkMode, setDarkMode })
     return (
         <nav className="navigation_bar">
 
+            {/* i don't think you have to name this "a" but i don't know any better */}
             <a href="/" className="home_button">
                 <img
                     src={homeIcon}
                     alt="Main Menu"
                 />
+                <Link
+                    src={homeIcon}
+                    alt="Main Menu"
+                    to="/"
+                >
+                </Link>
             </a>
 
             <h1>{title}</h1>
