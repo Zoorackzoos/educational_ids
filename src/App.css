@@ -223,3 +223,18 @@
     .help_and_about_page__text_container {
         white-space: pre-wrap;
     }
+
+    .help_and_about_page__contributor_image_div {
+        display: flex;
+        flex-direction: column;
+
+        margin-left: auto;
+    }
+
+    .help_and_about_page__contributor_image_div__image {
+        border: var(--border-and-border-color);
+        border-radius: var(--border-radius);
+
+        background-color: var(--button-background);
+        color: var(--page-text);
+    }
