@@ -1,4 +1,4 @@
-import showLogs from "./sub_web_pages/1_reuseable_components/ShowLogs.jsx";
+import showLogs from "./sub_web_pages/1_reuseable_components/ShowLogs.js";
 
 if (showLogs === true)
 {
@@ -15,10 +15,13 @@ import {
 } from 'react-router-dom';
 
 import MainMenu from './sub_web_pages/2_main_menu/MainMenu';
-import HelpAbout from './sub_web_pages/3_help_and_about/HelpAbout';
+import MLObservationDeck from "./sub_web_pages/3_ML_observation_deck/MLObservationDeck.jsx";
+import CyberSecurityEncyclopedia from "./sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.jsx";
+import HelpAbout from './sub_web_pages/5_help_and_about/HelpAbout';
 
 function App()
 {
+
     const [darkMode, setDarkMode] = useState(true);
 
     return (
@@ -30,6 +33,26 @@ function App()
                     path="/"
                     element={
                         <MainMenu
+                            darkMode={darkMode}
+                            setDarkMode={setDarkMode}
+                        />
+                    }
+                />
+
+                <Route
+                    path="/ML-Observation-deck"
+                    element={
+                        <MLObservationDeck
+                            darkMode={darkMode}
+                            setDarkMode={setDarkMode}
+                        />
+                    }
+                />
+
+                <Route
+                    path="/CyberSecurity-Encyclepdia"
+                    element={
+                        <CyberSecurityEncyclopedia
                             darkMode={darkMode}
                             setDarkMode={setDarkMode}
                         />

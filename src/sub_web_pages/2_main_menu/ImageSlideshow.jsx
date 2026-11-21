@@ -1,4 +1,4 @@
-import showLogs from "../1_reuseable_components/ShowLogs.jsx";
+import showLogs from "../1_reuseable_components/ShowLogs.js";
 
 if (showLogs === true)
 {

@@ -1,4 +1,4 @@
-import showLogs from "./sub_web_pages/1_reuseable_components/ShowLogs.jsx";
+import showLogs from "./sub_web_pages/1_reuseable_components/ShowLogs.js";
 
 if (showLogs)
 {

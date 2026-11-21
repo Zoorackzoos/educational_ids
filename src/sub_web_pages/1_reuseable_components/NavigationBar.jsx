@@ -1,4 +1,4 @@
-import showLogs from "./ShowLogs.jsx";
+import showLogs from "./ShowLogs.js";
 
 if (showLogs === true)
 {
@@ -16,7 +16,10 @@ function NavigationBar({ title, darkMode, setDarkMode })
         <nav className="navigation_bar">
 
             {/* i don't think you have to name this "a" but i don't know any better */}
-            <a href="/" className="home_button">
+            <a
+                href="/"
+                className="home_button"
+            >
                 <img
                     src={homeIcon}
                     alt="Main Menu"

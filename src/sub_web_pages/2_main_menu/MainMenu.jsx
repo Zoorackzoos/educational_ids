@@ -1,4 +1,4 @@
-import showLogs from "../1_reuseable_components/ShowLogs.jsx";
+import showLogs from "../1_reuseable_components/ShowLogs.js";
 
 if (showLogs === true)
 {
@@ -40,9 +40,11 @@ function MainMenu({ darkMode, setDarkMode })
                         ML observation deck
                     </button>
 
-                    <button className="main_menu__main_content__page_buttons__button">
+                    <Link
+                        to="/"
+                        className="main_menu__main_content__page_buttons__button">
                         Cybersecurity word encyclopedia
-                    </button>
+                    </Link>
 
                     <Link
                         to="/help-about"
