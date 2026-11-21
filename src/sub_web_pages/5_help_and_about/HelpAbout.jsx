@@ -7,8 +7,36 @@ if (showLogs === true)
 
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
 
+import HenryPicture from "../0_universal_assets/contributor_images/henry.png";
+import BrycePicture from "../0_universal_assets/contributor_images/bryce.png";
+import DuncanPicture from "../0_universal_assets/contributor_images/duncan.png";
+
 function HelpAbout({ darkMode, setDarkMode })
 {
+    const helpPageSections =
+    [
+        {
+            title: "Educational ML Powered IDS",
+            headingLevel: 2,
+            description: "The Educational ML Powered IDS is a collaborative project produced by Henry Sweely, Bryce Kolc and Duncan Holmes for their CSCE 469 - Secure Software Engineering college course. This project uses machine learning and a GUI interface to educate people about how a computer connects to the internet and what harmful connections look like."
+        },
+        {
+            title: "ML Observation Deck",
+            headingLevel: 3,
+            description: "The ML Observation Deck is where you can test our machine learning model to better understand what types of network traffic are dangerous and why. This comes with multiple views for better understanding."
+        },
+        {
+            title: "Cyber Security Word Encyclopedia",
+            headingLevel: 3,
+            description: "This is a digital encyclopedia for multiple cyber security vocabulary words explained by both the team and quotes from cited reliable sources."
+        },
+        {
+            title: "Help Page",
+            headingLevel: 3,
+            description: "This is where you are now. This explains the purpose of the different screens on this application."
+        }
+    ];
+
     return (
         <div
             className="main_menu"
@@ -22,22 +50,66 @@ function HelpAbout({ darkMode, setDarkMode })
             />
 
             <main>
+                <div
+                    className="help_and_about_page__main_content"
+                >
+                    {/* text that says things */}
+                    <div
+                        className="help_and_about_page__text_container"
+                    >
+                        {/*
+                        I hate arrow functions. You create a function in a variable
+                        and to use it you call it by it's variable name.
+                            some backwards shit man
+                        map's 1st parameter is the variables it takes in,
+                        then the stupid arrow =>
+                        then the 2nd parameter, the code it executes.
+                        */}
+                        {
+                            helpPageSections.map((section, index) =>
+                                (
+                                    <div
+                                        className="help_and_about_page__text_section"
+                                        key={index}
+                                    >
 
-                <h2>About This Application</h2>
+                                        {section.headingLevel === 2 && (
+                                            <h2>{section.title}</h2>
+                                        )}
 
-                <p>
-                    This application is an educational
-                    machine learning powered intrusion
-                    detection system.
-                </p>
+                                        {section.headingLevel === 3 && (
+                                            <h3>{section.title}</h3>
+                                        )}
 
-                <h2>How to Use</h2>
+                                        <p>{section.description}</p>
 
-                <p>
-                    Use the navigation menu to explore
-                    the different features of this application.
-                </p>
+                                        <br/>
 
+                                    </div>
+                                )
+                            )
+                        }
+                    </div>
+
+                    {/* contributor image elements to the right */}
+                    <div className="help_and_about_page__contributor_image_div">
+                        <img
+                            className="help_and_about_page__contributor_image_div__image"
+                            src={HenryPicture}
+                            alt="This is Henry Sweely, the ML expert in the team."
+                        />
+                        <img
+                            className="help_and_about_page__contributor_image_div__image"
+                            src={BrycePicture}
+                            alt="This is Bryce Kolc, the integration expert and more flexiable team member in the team."
+                        />
+                        <img
+                            className="help_and_about_page__contributor_image_div__image"
+                            src={DuncanPicture}
+                            alt="This is Duncan Holmes, the GUI expert in the team. I'm very silly <3."
+                        />
+                    </div>
+                </div>
             </main>
 
         </div>
