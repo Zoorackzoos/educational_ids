@@ -20,7 +20,7 @@
             --page-text: white;
             --button-background: black;
             --button-text: white;
-            --border-color: 2px solid gray;
+            --border-and-border-color: 2px solid gray;
             --dark-mode-slider-background: green;
             --dark-mode-circle-left-margin-percent: 50%;
         }
@@ -34,7 +34,7 @@
             --page-text: black;
             --button-background: #eeeeee;
             --button-text: black;
-            --border-color: 2px solid gray;
+            --border-and-border-color: 2px solid gray;
             --dark-mode-slider-background: red;
             --dark-mode-circle-left-margin-percent: -60%;
         }
@@ -56,7 +56,7 @@
         align-items: center;
 
         background-color: var(--navigation-bar-background);
-        border: var(--border-color);
+        border: var(--border-and-border-color);
 
         padding: 0 12px;
         gap: 12px;
@@ -68,76 +68,76 @@
         font-weight: normal;
     }
 
-/* Home Icon */
-    .home_button {
-        display: flex;
-        align-items: center;
-    }
+    /* Home Icon */
+        .home_button {
+            display: flex;
+            align-items: center;
+        }
 
-    .home_button img {
-        width: 36px;
-        height: 36px;
-    }
+        .home_button img {
+            width: 36px;
+            height: 36px;
+        }
 
-/* Dark Mode Section */
-    .dark_mode {
-        margin-left: auto;
+    /* Dark Mode Section */
+        .dark_mode {
+            margin-left: auto;
 
-        display: flex;
-        align-items: center;
-        gap: 12px;
-    }
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
-    .dark_mode p {
-        border: var(--border-color);
-        border-radius: var(--border-radius);
-        padding: 5px;
-        font-size: 16px;
-    }
+        .dark_mode p {
+            border: var(--border-and-border-color);
+            border-radius: var(--border-radius);
+            padding: 5px;
+            font-size: 16px;
+        }
 
-/* Toggle Switch */
-    /* Rectangle Background */
-    .toggle_switch_rectangle_background {
-        position: relative;
+    /* Toggle Switch */
+        /* Rectangle Background */
+        .toggle_switch_rectangle_background {
+            position: relative;
 
-        height: 32px;
-        width: 60px;
+            height: 32px;
+            width: 60px;
 
-        border: 1px solid white;
-        border-radius: var(--border-radius);
+            border: 1px solid white;
+            border-radius: var(--border-radius);
 
-        padding: 2px;
+            padding: 2px;
 
-        cursor: pointer;
+            cursor: pointer;
 
-        background-color: var(--dark-mode-slider-background);
-        transition: background-color 0.3s ease;
-    }
+            background-color: var(--dark-mode-slider-background);
+            transition: background-color 0.3s ease;
+        }
 
-    /* Circular Pin */
-    .toggle_switch_circle_pin {
-        position: absolute;
+        /* Circular Pin */
+        .toggle_switch_circle_pin {
+            position: absolute;
 
-        height: 26px;
-        width: 26px;
+            height: 26px;
+            width: 26px;
 
-        top: 2px;
-        left: 2px;
+            top: 2px;
+            left: 2px;
 
-        border: 1px solid white;
-        border-radius: 100%;
+            border: 1px solid white;
+            border-radius: 100%;
 
-        background-color: var(--button-background);
+            background-color: var(--button-background);
 
-        transform: translateX(28px);
-        transition: transform 0.3s ease;
-    }
+            transform: translateX(28px);
+            transition: transform 0.3s ease;
+        }
 
-    /* Light Mode: Move Circle Left */
-    .main_menu[data-theme="light"]
-    .toggle_switch_circle_pin {
-        transform: translateX(0);
-    }
+        /* Light Mode: Move Circle Left */
+        .main_menu[data-theme="light"]
+        .toggle_switch_circle_pin {
+            transform: translateX(0);
+        }
 
 /* main menu */
     /* Main Menu Content */
@@ -164,7 +164,7 @@
             background-color: var(--button-background);
             color: var(--button-text);
 
-            border: var(--border-color);
+            border: var(--border-and-border-color);
 
             padding: 7px 15px;
 
@@ -178,7 +178,7 @@
 
     /* image slideshow */
     .main_menu__image_slideshow{
-        border: var(--border-color);
+        border: var(--border-and-border-color);
         border-radius: var(--border-radius);
 
         margin-left: auto;
@@ -204,3 +204,22 @@
         .main_menu__image_slideshow__image.hidden {
             opacity: 0;
         }
+
+/* help & about page */
+    .help_and_about_page__main_content {
+        border: var(--border-and-border-color);
+        border-radius: var(--border-radius);
+
+        background-color: var(--button-background);
+        color: var(--page-text);
+
+        margin: 10px;
+        padding: 10px;
+
+        display: flex;
+        flex-direction: row;
+    }
+
+    .help_and_about_page__text_container {
+        white-space: pre-wrap;
+    }
