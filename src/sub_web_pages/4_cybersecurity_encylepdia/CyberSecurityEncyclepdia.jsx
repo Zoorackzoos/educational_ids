@@ -7,7 +7,7 @@ if (showLogs === true)
 
 import '../../App.css';
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
-import lady_and_duck_dancing_gif from "../0_universal_assets/gifs/lady_and_duck_dancing.gif"
+import cybersecurity_encyclopedia_database from "../../../static_database_files/json_files/cybersecurity_encyclopedia_database.json";
 
 function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
 {
@@ -21,10 +21,37 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
                 darkMode={darkMode}
                 setDarkMode={setDarkMode}
             />
-            <img
-                src={lady_and_duck_dancing_gif}
-                 alt="girl dancing with a duck"
-            />
+
+            <div
+                className="cybersecurity_encyclopedia__main_content_div"
+            >
+                {/* leftwards encyclopedia entry */}
+                <div
+                    className="cybersecurity_encyclopedia__scrollable_term_selector_container"
+                >
+                    {
+                        cybersecurity_encyclopedia_database.map((element,index) =>
+                            (
+                                <button
+                                    className="cybersecurity_encyclopedia__scrollable_term_selector_container__element"
+                                    id={"cybersecurity_encyclopedia_scrollable_container__element__name_button_" + index}
+                                    onClick={() => console.log(index)}
+                                >
+                                    {element.entry_title}
+                                </button>
+                            )
+                        )
+                    }
+                </div>
+
+                {/* rightward encyclopedia entry explanation */}
+                <div
+                    className="cybersecurity_encyclopedia__term_description_container"
+                >
+                    Text will show up here when you click a term on the left.
+                </div>
+
+            </div>
 
         </div>
     )

@@ -42,8 +42,10 @@
 .universal_parent_div {
     width: 100%;
     min-height: 100vh;
+
     background-color: var(--page-background);
     color: var(--page-text);
+
     font-family: Arial, sans-serif;
 }
 
@@ -237,4 +239,50 @@
 
         background-color: var(--button-background);
         color: var(--page-text);
+    }
+
+/* cyber security encyclopedia page */
+    .cybersecurity_encyclopedia__main_content_div {
+        display: flex;
+        flex-direction: row;
+
+        padding-top: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .cybersecurity_encyclopedia__scrollable_term_selector_container {
+        overflow-y: auto;
+
+        width: 50%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cybersecurity_encyclopedia__scrollable_term_selector_container__element {
+        border: var(--border-and-border-color);
+        border-radius: var(--border-radius);
+
+        background-color: var(--button-background);
+        color: var(--page-text);
+
+        cursor: pointer;
+
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .cybersecurity_encyclopedia__term_description_container {
+        border: var(--border-and-border-color);
+        border-radius: var(--border-radius);
+
+        background-color: var(--button-background);
+        color: var(--page-text);
+
+        margin: 10px;
+        padding: 10px;
+
+        width: 50%;
     }

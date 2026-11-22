@@ -1,0 +1,37 @@
+[
+  {
+    "cybersecurity_encyclopedia_database_id": 0,
+    "entry_title" : "ML (Machine Learning)",
+    "entry_description" : "Machine learning (ML) is a field of \n  study in artificial intelligence \n  concerned with the development \n  and study of statistical algorithms \n  that can learn from data and \n  generalize to unseen data, and \n  thus perform tasks without being \n  explicitly programmed.\n  -Wikipedia, Machine Learning, \n  Nov 7th 2026"
+  },
+  {
+    "cybersecurity_encyclopedia_database_id": 1,
+    "entry_title" : "IDS (Intrusion Detection System)",
+    "entry_description" : "TBD"
+  },
+  {
+    "cybersecurity_encyclopedia_database_id": 2,
+    "entry_title" : "DDOS and DOS attack",
+    "entry_description" : "TBD"
+  },
+  {
+    "cybersecurity_encyclopedia_database_id": 3,
+    "entry_title" : "Brute Force attack",
+    "entry_description" : "TBD"
+  },
+  {
+    "cybersecurity_encyclopedia_database_id": 4,
+    "entry_title" : "Port Scanning",
+    "entry_description" : "TBD"
+  },
+  {
+    "cybersecurity_encyclopedia_database_id": 5,
+    "entry_title" : "SQL injection",
+    "entry_description" : "TBD"
+  },
+  {
+    "cybersecurity_encyclopedia_database_id": 6,
+    "entry_title" : "Phishing attacks",
+    "entry_description" : "TBD"
+  }
+]

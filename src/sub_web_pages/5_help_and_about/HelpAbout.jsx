@@ -59,7 +59,7 @@ function HelpAbout({ darkMode, setDarkMode })
                     >
                         {/*
                         I hate arrow functions. You create a function in a variable
-                        and to use it you call it by it's variable name.
+                        and to use it you call it by its variable name.
                             some backwards shit man
                         map's 1st parameter is the variables it takes in,
                         then the stupid arrow =>
