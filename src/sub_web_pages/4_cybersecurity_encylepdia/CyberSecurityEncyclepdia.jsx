@@ -39,6 +39,7 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
                             (
                                 <button
                                     className="cybersecurity_encyclopedia__scrollable_term_selector_container__element"
+                                    key={index}
                                     id={"cybersecurity_encyclopedia_scrollable_container__element__name_button_" + index}
                                     onClick={() => console.log(index)}
                                 >
