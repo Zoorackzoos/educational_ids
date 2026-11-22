@@ -18,6 +18,12 @@ import MainMenu from './sub_web_pages/2_main_menu/MainMenu';
 import MLObservationDeck from "./sub_web_pages/3_ML_observation_deck/MLObservationDeck.jsx";
 import CyberSecurityEncyclopedia from "./sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.jsx";
 import HelpAbout from './sub_web_pages/5_help_and_about/HelpAbout';
+import {mainMenuPageString,
+    mlObservationDeckPageString,
+    cyberSecurityEncyclepdiaPageString,
+    helpAndAboutPageString}
+    from "./sub_web_pages/1_reuseable_components/PageNameVars.js";
+
 
 function App()
 {
@@ -30,7 +36,7 @@ function App()
             <Routes>
 
                 <Route
-                    path="/"
+                    path={mainMenuPageString}
                     element={
                         <MainMenu
                             darkMode={darkMode}
@@ -40,7 +46,7 @@ function App()
                 />
 
                 <Route
-                    path="/ML-Observation-deck"
+                    path={mlObservationDeckPageString}
                     element={
                         <MLObservationDeck
                             darkMode={darkMode}
@@ -50,7 +56,7 @@ function App()
                 />
 
                 <Route
-                    path="/CyberSecurity-Encyclepdia"
+                    path={cyberSecurityEncyclepdiaPageString}
                     element={
                         <CyberSecurityEncyclopedia
                             darkMode={darkMode}
@@ -60,7 +66,7 @@ function App()
                 />
 
                 <Route
-                    path="/help-about"
+                    path={helpAndAboutPageString}
                     element={
                         <HelpAbout
                             darkMode={darkMode}

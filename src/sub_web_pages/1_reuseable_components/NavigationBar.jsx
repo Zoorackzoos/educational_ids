@@ -9,6 +9,7 @@ import { Link } from 'react-router-dom';
 
 import '../../App.css';
 import homeIcon from "../0_universal_assets/home_icon.svg";
+import {mainMenuPageString} from "./PageNameVars.js";
 
 function NavigationBar({ title, darkMode, setDarkMode })
 {
@@ -17,7 +18,7 @@ function NavigationBar({ title, darkMode, setDarkMode })
 
             {/* i don't think you have to name this "a" but i don't know any better */}
             <a
-                href="/"
+                href={mainMenuPageString}
                 className="home_button"
             >
                 <img

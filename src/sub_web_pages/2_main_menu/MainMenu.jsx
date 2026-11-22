@@ -10,6 +10,11 @@ import { Link } from 'react-router-dom';
 import '../../App.css';
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
 import ImageSlideshow from "./ImageSlideshow.jsx";
+import {
+    cyberSecurityEncyclepdiaPageString,
+    helpAndAboutPageString,
+    mlObservationDeckPageString
+} from "../1_reuseable_components/PageNameVars.js";
 
 function MainMenu({ darkMode, setDarkMode })
 {
@@ -36,18 +41,22 @@ function MainMenu({ darkMode, setDarkMode })
                 {/* Main Menu Buttons */}
                 <main className="main_menu__main_content__page_buttons">
 
-                    <button className="main_menu__main_content__page_buttons__button">
+                    <Link
+                        to={mlObservationDeckPageString}
+                        className="main_menu__main_content__page_buttons__button"
+                    >
                         ML observation deck
-                    </button>
+                    </Link>
 
                     <Link
-                        to="/"
-                        className="main_menu__main_content__page_buttons__button">
+                        to={cyberSecurityEncyclepdiaPageString}
+                        className="main_menu__main_content__page_buttons__button"
+                    >
                         Cybersecurity word encyclopedia
                     </Link>
 
                     <Link
-                        to="/help-about"
+                        to={helpAndAboutPageString}
                         className="main_menu__main_content__page_buttons__button"
                     >
                         help &amp; about
