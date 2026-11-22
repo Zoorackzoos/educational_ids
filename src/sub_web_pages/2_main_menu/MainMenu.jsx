@@ -25,7 +25,7 @@ function MainMenu({ darkMode, setDarkMode })
 
     return (
         <div
-            className="main_menu"
+            className="universal_parent_div"
             data-theme={darkMode ? "dark" : "light"}
         >
 

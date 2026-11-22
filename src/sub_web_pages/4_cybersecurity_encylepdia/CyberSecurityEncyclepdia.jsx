@@ -12,7 +12,10 @@ import lady_and_duck_dancing_gif from "../0_universal_assets/gifs/lady_and_duck_
 function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
 {
     return (
-        <div>
+        <div
+            className="universal_parent_div"
+            data-theme={darkMode ? "dark" : "light"}
+        >
             <NavigationBar
                 title="Educatioinal ML Powered IDS - CyberSecurity Encyclepdia"
                 darkMode={darkMode}

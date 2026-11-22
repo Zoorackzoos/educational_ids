@@ -39,7 +39,7 @@
             --dark-mode-circle-left-margin-percent: -60%;
         }
 
-.main_menu {
+.universal_parent_div {
     width: 100%;
     min-height: 100vh;
     background-color: var(--page-background);
@@ -134,7 +134,7 @@
         }
 
         /* Light Mode: Move Circle Left */
-        .main_menu[data-theme="light"]
+        .universal_parent_div[data-theme="light"]
         .toggle_switch_circle_pin {
             transform: translateX(0);
         }
