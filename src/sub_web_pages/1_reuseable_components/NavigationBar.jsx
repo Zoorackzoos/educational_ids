@@ -16,22 +16,20 @@ function NavigationBar({ title, darkMode, setDarkMode })
     return (
         <nav className="navigation_bar">
 
-            {/* i don't think you have to name this "a" but i don't know any better */}
-            <a
-                href={mainMenuPageString}
+            <button
                 className="home_button"
             >
-                <img
-                    src={homeIcon}
-                    alt="Main Menu"
-                />
                 <Link
                     src={homeIcon}
                     alt="Main Menu"
-                    to="/"
+                    to={mainMenuPageString}
                 >
+                    <img
+                        src={homeIcon}
+                        alt="Main Menu"
+                    />
                 </Link>
-            </a>
+            </button>
 
             <h1>{title}</h1>
 

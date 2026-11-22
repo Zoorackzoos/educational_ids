@@ -74,6 +74,8 @@
         .home_button {
             display: flex;
             align-items: center;
+            background: none;
+            border: none;
         }
 
         .home_button img {

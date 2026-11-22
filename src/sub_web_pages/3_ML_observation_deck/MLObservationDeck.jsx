@@ -11,6 +11,11 @@ import lady_and_duck_dancing_gif from "../0_universal_assets/gifs/lady_and_duck_
 
 function MLObservationDeck({ darkMode, setDarkMode })
 {
+    if (showLogs === true)
+    {
+        console.log("src/sub_web_pages/3_ML_observation_deck/MLObservationDeck.jsx --> MLObservationDeck");
+    }
+
     return (
       <div
         className="universal_parent_div"

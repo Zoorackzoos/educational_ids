@@ -11,6 +11,11 @@ import cybersecurity_encyclopedia_database from "../../../static_database_files/
 
 function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
 {
+    if (showLogs === true)
+    {
+        console.log("src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.js --> CyberSecurityEncyclopedia");
+    }
+
     return (
         <div
             className="universal_parent_div"

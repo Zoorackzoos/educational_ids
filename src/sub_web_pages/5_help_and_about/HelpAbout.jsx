@@ -13,6 +13,11 @@ import DuncanPicture from "../0_universal_assets/contributor_images/duncan.png";
 
 function HelpAbout({ darkMode, setDarkMode })
 {
+    if (showLogs === true)
+    {
+        console.log("src/sub_web_pages/3_help_and_about/HelpAbout.jsx --> HelpAbout");
+    }
+
     const helpPageSections =
     [
         {
