@@ -8,6 +8,21 @@ if (showLogs === true)
 import '../../App.css';
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
 import cybersecurity_encyclopedia_database from "../../../static_database_files/json_files/cybersecurity_encyclopedia_database.json";
+import {useState} from "react";
+
+function getAndUpdateCybersecurityEncyclopediaEntry(
+    elementParameter,
+    indexParameter,
+    setVariableFunction
+)
+{
+    if (showLogs === true)
+    {
+        console.log("src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.js --> getAndUpdateCybersecurityEncyclopediaEntry");
+    }
+    
+    setVariableFunction(elementParameter.entry_description);
+}
 
 function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
 {
@@ -15,6 +30,8 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
     {
         console.log("src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.js --> CyberSecurityEncyclopedia");
     }
+
+    let [cybersecurityEncyclopediaTermDescription, setCyberSecurityEncyclopediaTermDescription] = useState("Text will show up here when you click a term on the left.");
 
     return (
         <div
@@ -41,7 +58,7 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
                                     className="cybersecurity_encyclopedia__scrollable_term_selector_container__element"
                                     key={index}
                                     id={"cybersecurity_encyclopedia_scrollable_container__element__name_button_" + index}
-                                    onClick={() => console.log(index)}
+                                    onClick={() => getAndUpdateCybersecurityEncyclopediaEntry(element, index, setCyberSecurityEncyclopediaTermDescription)}
                                 >
                                     {element.entry_title}
                                 </button>
@@ -54,7 +71,7 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
                 <div
                     className="cybersecurity_encyclopedia__term_description_container"
                 >
-                    Text will show up here when you click a term on the left.
+                    {cybersecurityEncyclopediaTermDescription}
                 </div>
 
             </div>
