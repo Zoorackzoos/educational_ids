@@ -11,7 +11,7 @@ import '../../App.css';
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
 import ImageSlideshow from "./ImageSlideshow.jsx";
 import {
-    cyberSecurityEncyclepdiaPageString,
+    cyberSecurityEncyclopediaPageString,
     helpAndAboutPageString,
     mlObservationDeckPageString
 } from "../1_reuseable_components/PageNameVars.js";
@@ -49,7 +49,7 @@ function MainMenu({ darkMode, setDarkMode })
                     </Link>
 
                     <Link
-                        to={cyberSecurityEncyclepdiaPageString}
+                        to={cyberSecurityEncyclopediaPageString}
                         className="main_menu__main_content__page_buttons__button"
                     >
                         Cybersecurity word encyclopedia

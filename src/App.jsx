@@ -20,7 +20,7 @@ import CyberSecurityEncyclopedia from "./sub_web_pages/4_cybersecurity_encylepdi
 import HelpAbout from './sub_web_pages/5_help_and_about/HelpAbout';
 import {mainMenuPageString,
     mlObservationDeckPageString,
-    cyberSecurityEncyclepdiaPageString,
+    cyberSecurityEncyclopediaPageString,
     helpAndAboutPageString}
     from "./sub_web_pages/1_reuseable_components/PageNameVars.js";
 
@@ -56,7 +56,7 @@ function App()
                 />
 
                 <Route
-                    path={cyberSecurityEncyclepdiaPageString}
+                    path={cyberSecurityEncyclopediaPageString}
                     element={
                         <CyberSecurityEncyclopedia
                             darkMode={darkMode}
