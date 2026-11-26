@@ -8,21 +8,71 @@ if (showLogs === true)
 
 import '../../App.css';
 import NavigationBar from "../1_reuseable_components/NavigationBar.jsx";
-import cybersecurity_encyclopedia_database from "../../../static_database_files/json_files/cybersecurity_encyclopedia_database.json";
+import cybersecurity_encyclopedia_database from "../../../public/static_database_files/json_files/cybersecurity_encyclopedia_database.json";
 import {useState} from "react";
 
-function getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton(
+async function getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton(
     elementParameter,
     indexParameter,
     setCyberSecurityEncyclopediaTermDescription,
     setCybersecurityEncyclopediaSelectedButtonIndex
 )
 {
-    setCyberSecurityEncyclopediaTermDescription(
-        elementParameter.entry_description
-    );
+    try
+    {
+        // Construct the URL to the Markdown file.
+        const markdownFileURL =
+            import.meta.env.BASE_URL +
+            elementParameter.entry_description;
 
-    setCybersecurityEncyclopediaSelectedButtonIndex(indexParameter);
+        if (showLogs === true)
+        {
+            console.log("src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.js --> getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton --> markdownFileURL =",markdownFileURL);
+        }
+
+        // Retrieve the Markdown file from the server.
+        const response = await fetch(markdownFileURL);
+
+        // Make sure the file was successfully retrieved.
+        if (!response.ok)
+        {
+            throw new Error(
+                "src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclopedia.jsx --> getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton --> Failed to retrieve Markdown file: " +
+                response.status
+            );
+        }
+
+        // Convert the response into ordinary text.
+        const markdownText = await response.text();
+
+        if (markdownText.trim().startsWith("<!doctype html>"))
+        {
+            throw new Error(
+                "The requested Markdown file returned HTML instead."
+            );
+        }
+
+        if (showLogs === true)
+        {
+            console.log("src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.js --> getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton --> markdownText =",markdownText);
+        }
+
+        // Update the displayed encyclopedia description.
+        setCyberSecurityEncyclopediaTermDescription(markdownText);
+
+        // Update the selected button.
+        setCybersecurityEncyclopediaSelectedButtonIndex(
+            indexParameter
+        );
+    }
+    catch (error)
+    {
+        console.error(error);
+
+        setCyberSecurityEncyclopediaTermDescription(
+            "src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclopedia.jsx --> getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton --> Unable to load this encyclopedia entry."
+        );
+    }
 }
 
 function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
