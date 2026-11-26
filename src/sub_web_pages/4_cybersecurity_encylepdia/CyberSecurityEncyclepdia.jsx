@@ -14,20 +14,14 @@ function getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton(
     elementParameter,
     indexParameter,
     setCyberSecurityEncyclopediaTermDescription,
-    buttonID
+    setCybersecurityEncyclopediaSelectedButtonIndex
 )
 {
-    if (showLogs === true)
-    {
-        console.log("src/sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.js --> getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton");
-    }
+    setCyberSecurityEncyclopediaTermDescription(
+        elementParameter.entry_description
+    );
 
-    let buttonElement = document.getElementById(buttonID);
-    
-    setCyberSecurityEncyclopediaTermDescription(elementParameter.entry_description);
-    // if i do this way i also need to make every element of this className to be set to their normal css values
-    // and if i'm doing that i might as well use fancy pants ract class stuff
-    buttonElement.style.backgroundColor = "blue";
+    setCybersecurityEncyclopediaSelectedButtonIndex(indexParameter);
 }
 
 function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
@@ -38,9 +32,11 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
     }
 
     let [cybersecurityEncyclopediaTermDescription, setCyberSecurityEncyclopediaTermDescription] = useState("Text will show up here when you click a term on the left.");
-    // idk where to put this =(
-    let [cybersecurityEncyclopediaButtonHighlightBool,
-        setCybersecurityEncyclopediaButtonHighlightBool] = useState(true);
+
+    const [
+        cybersecurityEncyclopediaSelectedButtonIndex,
+        setCybersecurityEncyclopediaSelectedButtonIndex
+    ] = useState(null);
 
     return (
         <div
@@ -64,14 +60,18 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
                         cybersecurity_encyclopedia_database.map((element,index) =>
                             (
                                 <button
-                                    className="cybersecurity_encyclopedia__scrollable_term_selector_container__element"
+                                    className={
+                                        cybersecurityEncyclopediaSelectedButtonIndex === index
+                                            ? "cybersecurity_encyclopedia__scrollable_term_selector_container__element cybersecurity_encyclopedia__scrollable_term_selector_container__element--selected"
+                                            : "cybersecurity_encyclopedia__scrollable_term_selector_container__element"
+                                    }
                                     key={index}
                                     id={"cybersecurity_encyclopedia_scrollable_container__element__name_button_" + index}
                                     onClick={() => getAndUpdateCybersecurityEncyclopediaEntryDescriptionAndButton(
                                         element,
                                         index,
                                         setCyberSecurityEncyclopediaTermDescription,
-                                        "cybersecurity_encyclopedia_scrollable_container__element__name_button_" + index
+                                        setCybersecurityEncyclopediaSelectedButtonIndex
                                     )}
                                 >
                                     {element.entry_title}

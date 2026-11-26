@@ -23,6 +23,7 @@
             --border-and-border-color: 2px solid gray;
             --dark-mode-slider-background: green;
             --dark-mode-circle-left-margin-percent: 50%;
+            --selected-button: #002080
         }
 
         /*
@@ -37,6 +38,7 @@
             --border-and-border-color: 2px solid gray;
             --dark-mode-slider-background: red;
             --dark-mode-circle-left-margin-percent: -60%;
+            --selected-button: #003ff5
         }
 
 .universal_parent_div {
@@ -244,20 +246,6 @@
     }
 
 /* cyber security encyclopedia page */
-    * [selected-button="true"] [data-theme="dark"] {
-        background-color: darkblue;
-    }
-
-    * [selected-button="true"] [data-theme="light"] {
-        background-color: blue;
-    }
-
-    /*
-    * [selected-button="false"] {
-        background-color: var(--button-background);
-    }
-    */
-
     .cybersecurity_encyclopedia__main_content_div {
         display: flex;
         flex-direction: row;
@@ -288,6 +276,11 @@
 
         margin: 10px;
         padding: 10px;
+    }
+
+    .cybersecurity_encyclopedia__scrollable_term_selector_container__element--selected {
+        background-color: var(--selected-button);
+        color: white;
     }
 
     .cybersecurity_encyclopedia__term_description_container {
