@@ -244,6 +244,20 @@
     }
 
 /* cyber security encyclopedia page */
+    * [selected-button="true"] [data-theme="dark"] {
+        background-color: darkblue;
+    }
+
+    * [selected-button="true"] [data-theme="light"] {
+        background-color: blue;
+    }
+
+    /*
+    * [selected-button="false"] {
+        background-color: var(--button-background);
+    }
+    */
+
     .cybersecurity_encyclopedia__main_content_div {
         display: flex;
         flex-direction: row;
