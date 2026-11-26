@@ -1,4 +1,5 @@
 import showLogs from "../1_reuseable_components/ShowLogs.js";
+import ReactMarkdown from "react-markdown";
 
 if (showLogs === true)
 {
@@ -85,7 +86,9 @@ function CyberSecurityEncyclopedia({ darkMode, setDarkMode })
                 <div
                     className="cybersecurity_encyclopedia__term_description_container"
                 >
-                    {cybersecurityEncyclopediaTermDescription}
+                    <ReactMarkdown>
+                        {cybersecurityEncyclopediaTermDescription}
+                    </ReactMarkdown>
                 </div>
 
             </div>
