@@ -16,7 +16,7 @@ import {
 
 import MainMenu from './sub_web_pages/2_main_menu/MainMenu';
 import MLObservationDeck from "./sub_web_pages/3_ML_observation_deck/MLObservationDeck.jsx";
-import CyberSecurityEncyclopedia from "./sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclepdia.jsx";
+import CyberSecurityEncyclopedia from "./sub_web_pages/4_cybersecurity_encylepdia/CyberSecurityEncyclopedia.jsx";
 import HelpAbout from './sub_web_pages/5_help_and_about/HelpAbout';
 import {mainMenuPageString,
     mlObservationDeckPageString,
