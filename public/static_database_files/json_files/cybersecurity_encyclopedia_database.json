@@ -7,31 +7,31 @@
   {
     "cybersecurity_encyclopedia_database_id": 1,
     "entry_title" : "IDS (Intrusion Detection System)",
-    "entry_description" : "TBD"
+    "entry_description" : "static_database_files/markdown_files/IDS_(Intrusion_Detection_System).md"
   },
   {
     "cybersecurity_encyclopedia_database_id": 2,
     "entry_title" : "DDOS and DOS attack",
-    "entry_description" : "TBD"
+    "entry_description" : "static_database_files/markdown_files/DDOS_and_DOS_attack.md"
   },
   {
     "cybersecurity_encyclopedia_database_id": 3,
-    "entry_title" : "Brute Force attack",
-    "entry_description" : "TBD"
+    "entry_title" : "Brute Force Attack",
+    "entry_description" : "static_database_files/markdown_files/Brute_Force_Attack.md"
   },
   {
     "cybersecurity_encyclopedia_database_id": 4,
     "entry_title" : "Port Scanning",
-    "entry_description" : "TBD"
+    "entry_description" : "static_database_files/markdown_files/Port_Scanning.md"
   },
   {
     "cybersecurity_encyclopedia_database_id": 5,
-    "entry_title" : "SQL injection",
-    "entry_description" : "TBD"
+    "entry_title" : "SQL Injection",
+    "entry_description" : "static_database_files/markdown_files/SQL_Injection.md"
   },
   {
     "cybersecurity_encyclopedia_database_id": 6,
-    "entry_title" : "Phishing attacks",
-    "entry_description" : "TBD"
+    "entry_title" : "Phishing Attacks",
+    "entry_description" : "static_database_files/markdown_files/Phishing_Attacks.md"
   }
 ]
