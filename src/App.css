@@ -202,6 +202,8 @@
             width: 360px;
             height: 360px;
 
+            padding: 10px;
+
             transition: opacity 0.5s ease;
             object-fit: contain;
         }
