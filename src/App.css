@@ -259,7 +259,7 @@
         overflow-y: auto;
 
         width: 50%;
-        height: 100%;
+        height: 425px;
 
         display: flex;
         flex-direction: column;
@@ -295,6 +295,9 @@
         padding: 10px;
 
         width: 50%;
+        height: 425px;
+
+        overflow: auto;
     }
 
     .cybersecurity_encyclopedia__term_description_container ol,

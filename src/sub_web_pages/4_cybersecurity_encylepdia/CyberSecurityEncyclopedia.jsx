@@ -18,6 +18,7 @@ const modules = import.meta.glob("/src/content/encyclopedia/*.md", {
     eager: true,
 });
 
+/* Claude made this. I hate regex */
 const entries = Object.entries(modules)
     .map(([path, text]) => {
         const slug = path.split("/").pop().replace(".md", "");
