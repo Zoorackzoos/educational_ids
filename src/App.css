@@ -140,7 +140,7 @@
         }
 
         /* Light Mode: Move Circle Left */
-        .universal_parent_div[data-theme="light"]
+        .universal_parent_div[data-theme="light"],
         .toggle_switch_circle_pin {
             transform: translateX(0);
         }
@@ -290,8 +290,15 @@
         background-color: var(--button-background);
         color: var(--page-text);
 
-        margin: 10px;
+        /*margin: 10px;*/
+        margin: 0 0 1em;
         padding: 10px;
 
         width: 50%;
+    }
+
+    .cybersecurity_encyclopedia__term_description_container ol,
+    .cybersecurity_encyclopedia__term_description_container ul {
+        padding-left: 1.5em;
+        margin: 0 0 1em;
     }
