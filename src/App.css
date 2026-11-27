@@ -300,6 +300,11 @@
         overflow: auto;
     }
 
+    /* allows for multiple "\n"s */
+    .cybersecurity_encyclopedia__term_description_container p {
+        margin: 0 0 1em;
+    }
+
     .cybersecurity_encyclopedia__term_description_container ol,
     .cybersecurity_encyclopedia__term_description_container ul {
         padding-left: 1.5em;

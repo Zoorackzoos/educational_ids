@@ -1,6 +1,6 @@
 # Brute Force Attack
 
-"In cryptography, a brute-force attack or exhaustive key search is a cryptanalytic attack that consists of an attacker submitting many possible keys or passwords with the hope of eventually guessing correctly. This strategy can theoretically be used to break any form of encryption that is not information-theoretically secure. However, in a properly designed cryptosystem the chance of successfully guessing the key is negligible." -[wikipedia, Brute-force attack, April 2026](https://en.wikipedia.org/wiki/Brute-force_attack)  
+> "In cryptography, a brute-force attack or exhaustive key search is a cryptanalytic attack that consists of an attacker submitting many possible keys or passwords with the hope of eventually guessing correctly. This strategy can theoretically be used to break any form of encryption that is not information-theoretically secure. However, in a properly designed cryptosystem the chance of successfully guessing the key is negligible." -[wikipedia, Brute-force attack, April 2026](https://en.wikipedia.org/wiki/Brute-force_attack)  
 
 A easy to understand way on how brute force attacks are prevented is by making the user who's putting in the credentials: 
 1. fill out a captcha, a robot test. 
