@@ -1,8 +1,0 @@
-<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-	<defs>
-		<image  width="48" height="48" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwAQMAAABtzGvEAAAAAXNSR0IB2cksfwAAAAZQTFRFAAAA////pdmf3QAAAHpJREFUeJxjZAADRqwU/wcg+RE/9ZAfN4Wu4a/zRlzUQ3mwEih10B6ZaqoDUy01YIpR/gGQqqjEQpXUgC0qqmMQeMjIX1j/XxBE7d8rDKQ2xt8UB1IX1W/qA6mXHAzyFxn537Iw2INsZ2T4D7bP+Q+I+qn+AL+n8YQZALCxZLFnUvm9AAAAAElFTkSuQmCC"/>
-	</defs>
-	<style>
-	</style>
-	<use id="Background" href="#img1" x="0" y="0"/>
-</svg>
