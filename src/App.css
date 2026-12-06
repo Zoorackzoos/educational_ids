@@ -140,7 +140,7 @@
         }
 
         /* Light Mode: Move Circle Left */
-        .universal_parent_div[data-theme="light"],
+        .universal_parent_div[data-theme="light"]
         .toggle_switch_circle_pin {
             transform: translateX(0);
         }
